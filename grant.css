@@ -1,0 +1,9 @@
+.calculator-tabs { display: flex; gap: 8px; padding: 18px 7%; background: #f4f2f0; }
+.calculator-tabs button[aria-pressed="true"] { background: #b20f2d; color: white; border-color: #b20f2d; }
+.grant-table { overflow-x: auto; margin-top: 24px; }
+.grant-table table { width: 100%; border-collapse: collapse; }
+.grant-table :is(th,td) { padding: 12px; border-bottom: 1px solid #eee; text-align: left; }
+.grant-table td { white-space: nowrap; }
+.grant-inputs { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.grant-inputs label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.grant-inputs input { padding: 10px; border: 1px solid #ddd; width: 145px; }
